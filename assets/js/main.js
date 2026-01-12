@@ -92,6 +92,22 @@
     });
   }
 
+  // Gallery lightbox
+  if ($(".gallery-item").elExists()) {
+    $(".gallery-item").magnificPopup({
+      type: "image",
+      gallery: {
+        enabled: true,
+        navigateByImgClick: true,
+        preload: [0, 1]
+      },
+      mainClass: "mfp-fade",
+      removalDelay: 160,
+      preloader: true,
+      fixedContentPos: true,
+    });
+  }
+
 
 
 
